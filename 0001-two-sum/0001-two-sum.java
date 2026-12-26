@@ -8,5 +8,19 @@ class Solution {
             }
         }
         return new int[]{};
+        // Arrays.sort(nums);
+        // int left = 0;
+        // int right = nums.length-1;
+        // while(left<right){
+        //     int current = nums[left] + nums[right];
+        //     if(current == target){
+        //         return new int[] {left, right};
+        //     }else if(current<target){
+        //         left++;
+        //     }else{
+        //         right--;
+        //     }
+        // }
+        // return new int[]{};
     }
 }
