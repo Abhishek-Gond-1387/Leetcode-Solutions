@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0223-rectangle-area](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0263-ugly-number) |
@@ -321,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/Abhishek-Gond-1387/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
