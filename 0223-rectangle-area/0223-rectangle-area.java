@@ -6,7 +6,9 @@ class Solution {
         int overlapWidth = Math.max(0, Math.min(ax2, bx2) - Math.max(ax1, bx1));
         int overlapHeight = Math.max(0, Math.min(ay2, by2) - Math.max(ay1, by1));
 
-        int overlapArea = overlapWidth*overlapHeight;
-        return areaA+areaB-overlapArea;
+        //int overlapArea = overlapWidth*overlapHeight;
+        //return areaA+areaB-overlapArea;
+
+        return areaA+areaB-overlapWidth*overlapHeight;
     }
 }
